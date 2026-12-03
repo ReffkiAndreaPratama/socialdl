@@ -14,8 +14,23 @@ Only download content you **own**, have **permission** for, or that is **license
 
 ## Install
 
+**Clone & ready-to-use:**
 ```bash
-pip install -e .                 # or pip install socialdl
+git clone https://github.com/ReffkiAndreaPratama/socialdl.git
+cd socialdl
+make install                      # venv + pip install -e . + yt-dlp + gallery-dl + ffmpeg check
+make doctor                       # socialdl --doctor
+# or manual:
+python3 -m venv .venv && . .venv/bin/activate
+pip install -e . && pip install yt-dlp gallery-dl
+```
+```bash
+# or pip install git+https://github.com/ReffkiAndreaPratama/socialdl
+# or Docker:
+docker build -t socialdl . && docker run --rm -v "$PWD/downloads:/app/downloads" socialdl URL -o downloads
+```
+```bash
+pip install -e .                 # local
 pip install yt-dlp               # REQUIRED extractor (kept current)
 pip install gallery-dl           # optional, better photos
 # ffmpeg REQUIRED for merging video+audio:

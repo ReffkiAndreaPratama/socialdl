@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socialdl"
+version = "0.1.0"
+description = "Download video & photo from social media (Instagram, YouTube, X/Twitter, Facebook, TikTok)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "socialdl" }]
+keywords = ["download", "social-media", "youtube", "instagram", "tiktok", "twitter", "facebook", "yt-dlp"]
+classifiers = ["Environment :: Console", "Topic :: Multimedia :: Video", "Topic :: Multimedia :: Sound/Audio"]
+
+[project.optional-dependencies]
+server = ["fastapi", "uvicorn"]
+dev = ["pytest"]
+
+[project.scripts]
+socialdl = "socialdl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["socialdl*"]

@@ -14,6 +14,7 @@ keywords = ["download", "social-media", "youtube", "instagram", "tiktok", "twitt
 classifiers = ["Environment :: Console", "Topic :: Multimedia :: Video", "Topic :: Multimedia :: Sound/Audio"]
 
 [project.optional-dependencies]
+all = ["yt-dlp", "gallery-dl", "fastapi", "uvicorn"]
 server = ["fastapi", "uvicorn"]
 dev = ["pytest"]
 
